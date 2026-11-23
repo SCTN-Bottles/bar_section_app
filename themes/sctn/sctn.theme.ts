@@ -98,7 +98,7 @@ export const sctnTheme = defineTheme({
   "--sctn-drink-sign-board-after-inset": "16px 4px",
   "--sctn-drink-sign-board-after-background": "radial-gradient(circle, #fffce4 2px, #ffe8a0 3px, #d58c28 4px, transparent 5px) top left / 12px 18px no-repeat space,\n    radial-gradient(circle, #fffce4 2px, #ffe8a0 3px, #d58c28 4px, transparent 5px) top right / 12px 18px no-repeat space",
   "--sctn-drink-sign-face-border": "2px solid #82521c",
-  "--sctn-drink-sign-face-background": "repeating-linear-gradient(to bottom, #fff 0, #fff calc(var(--drink-sign-row-height) - 1px), #b8bec5 calc(var(--drink-sign-row-height) - 1px), #b8bec5 var(--drink-sign-row-height))",
+  "--sctn-drink-sign-face-background": "repeating-linear-gradient(to bottom, #fff 0, #fff calc(var(--sctn-drink-sign-row-height) - 1px), #b8bec5 calc(var(--sctn-drink-sign-row-height) - 1px), #b8bec5 var(--sctn-drink-sign-row-height))",
   "--sctn-drink-sign-face-box-shadow": "inset 0 2px 7px #0002, 0 0 0 2px #ffe5a0",
   "--sctn-drink-sign-message-color": "#111",
   "--sctn-drink-sign-message-font-size": "30px",

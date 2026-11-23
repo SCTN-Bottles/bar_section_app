@@ -1,4 +1,4 @@
-export const MAX_DRINK_SIGN_LENGTH = 80;
+export const MAX_DRINK_SIGN_LENGTH = 30;
 export const DRINK_SIGN_CONTENT_ERROR = "Slurs are not allowed on drink signs. Please change your message to continue.";
 
 // Keep this list specific to slurs: general profanity is intentionally allowed.

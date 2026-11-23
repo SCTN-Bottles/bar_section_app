@@ -243,9 +243,9 @@ export default function WeeklyBookingEditor({ venue, disabled, menuRefreshVersio
       {!days.length && <Text as="p" type="supporting" color="secondary" className="text-sm text-neutral-500">Choose at least one day.</Text>}
     </fieldset>
 
-    {message && <Text as="p" type="inherit" color="inherit" role="status" className="mt-5 rounded-md border border-primary px-4 py-3 text-sm">{message}</Text>}
-    {error && <Text as="p" type="inherit" color="inherit" role="alert" className="mt-5 text-sm text-red-700">{error}</Text>}
-    {confirmedDates.length > 0 && !selectionConfirmed && <Text as="p" type="supporting" color="secondary" className="mt-5 text-sm text-neutral-500">Confirm your updated days to continue editing. Your current edits are kept until you confirm.</Text>}
+    {message && <Text as="p" display="block" type="inherit" color="inherit" role="status" className="mt-5 rounded-md border border-primary px-4 py-3 text-sm">{message}</Text>}
+    {error && <Text as="p" display="block" type="inherit" color="inherit" role="alert" className="mt-5 text-sm text-red-700">{error}</Text>}
+    {confirmedDates.length > 0 && !selectionConfirmed && <Text as="p" display="block" type="supporting" color="secondary" className="mt-5 text-sm text-neutral-500">Confirm your updated days to continue editing. Your current edits are kept until you confirm.</Text>}
 
     {selectionConfirmed && sections.length > 0 && <fieldset disabled={Boolean(busy) || disabled} className="mt-7 space-y-5 disabled:opacity-60">
       <HStack gap={2} vAlign="stretch" wrap="wrap" role="tablist" aria-label="Confirmed booking days" className="">
